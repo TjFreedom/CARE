@@ -1,1 +1,50 @@
 /home    /    301
+
+# Old Shopify product pages → homepage (products section)
+/products/alastin-regenerating-skin-nectar    /    301
+/products/alastin-a-luminate-brightening-serum    /    301
+/products/alastin-c-radical-defense-antioxidant-serum    /    301
+/products/alastin-ultra-nourishing-moisturizer    /    301
+/products/alastin-silkshield-all-mineral-sunscreen    /    301
+/products/alastin-hydratint-pro-mineral-broad-spectrum-sunscreen    /    301
+/products/cuvget-stimulating-serum    /    301
+/products/cuvget-vitamin-ampoules    /    301
+/products/cuvget-protective-day-cream    /    301
+/products/cuvget-renewal-night-cream    /    301
+/products/cuvget-exfoliating-foaming-cleanser    /    301
+/products/*    /    301
+
+# Old Shopify collection pages → services
+/collections/*    /services.html    301
+
+# Old Shopify page slugs → new HTML pages
+/pages/our-specialists    /providers.html    301
+/pages/specialists    /providers.html    301
+/pages/providers    /providers.html    301
+/pages/payment-plans    /payment-plans.html    301
+/pages/financing    /payment-plans.html    301
+/pages/before-after    /before-afters.html    301
+/pages/before-afters    /before-afters.html    301
+/pages/gallery    /before-afters.html    301
+/pages/services    /services.html    301
+/pages/contact    /contact.html    301
+/pages/contact-us    /contact.html    301
+/pages/about    /    301
+/pages/about-us    /    301
+/pages/*    /    301
+
+# Clean URL aliases (no .html extension) → canonical .html versions
+/services    /services.html    301
+/providers    /providers.html    301
+/contact    /contact.html    301
+/before-afters    /before-afters.html    301
+/payment-plans    /payment-plans.html    301
+
+# Shopify blog/article paths
+/blogs/*    /    301
+/blog/*    /    301
+
+# Shopify account/cart paths
+/account    /    301
+/cart    /    301
+/checkout    /    301
